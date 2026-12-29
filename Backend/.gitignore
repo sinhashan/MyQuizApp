@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.wrangler/
+.tokenguard/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite
+*.sqlite-*
+legacy-attempts.json
+import-attempts.sql
+legacy-users*.json
+legacy-user-map*.json

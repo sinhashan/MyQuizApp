@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "557282755214",
+    "project_id": "myquizapp-81df3",
+    "storage_bucket": "myquizapp-81df3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557282755214:android:02bd9703dd06fc16223fdf",
+        "android_client_info": {
+          "package_name": "com.myquizapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "557282755214-253j2hjfmfdd8vhrpa0ha2qfblj2abvu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myquizapp",
+            "certificate_hash": "b459892be3136680f499677ab04e7cc56ed1e635"
+          }
+        },
+        {
+          "client_id": "557282755214-o4thfeblbdc00ealbh4c0g5jdcabe3mg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.myquizapp",
+            "certificate_hash": "93152208ad164a4cbd70ff5b644ec99fce40c5ae"
+          }
+        },
+        {
+          "client_id": "557282755214-4ajg5p8a6o1v5lt3q8njcks8r1bpl5r6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-csNXwZ-sNYQJRLoC2Prl6GbnwBJSgBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "557282755214-4ajg5p8a6o1v5lt3q8njcks8r1bpl5r6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

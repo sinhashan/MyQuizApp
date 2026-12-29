@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "myquizapp-api",
+  "main": "src/worker.ts",
+  "compatibility_date": "2025-09-17",
+  "compatibility_flags": ["nodejs_compat", "enable_nodejs_http_server_modules"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "env": {
+    "development": {
+      "name": "myquizapp-api-development",
+      "triggers": { "crons": ["*/15 * * * *"] },
+      "vars": {
+        "ENVIRONMENT": "development",
+        "FIREBASE_PROJECT_ID": "myquizapp-81df3",
+        "CORS_ORIGINS": "http://localhost:8081,http://127.0.0.1:8081",
+        "SERVER_URL": "https://myquizapp-api-development.sinhashan41.workers.dev",
+        "R2_BUCKET_NAME": "quiz-app-all-data"
+      },
+      "d1_databases": [{
+        "binding": "DB", "database_name": "myquizappdb",
+        "database_id": "c8447dfd-d07e-46c5-bc20-b509dad5511d",
+        "migrations_dir": "database/migrations",
+        "remote": true
+      }],
+      "r2_buckets": [{
+        "binding": "CONTENT_BUCKET", "bucket_name": "quiz-app-all-data",
+        "remote": true
+      }, {
+              "binding": "ALL_BOOKS_BUCKET", "bucket_name": "quiz-app-all-data",
+        "remote": true
+      }, {
+        "binding": "MOCK_TEST_BUCKET", "bucket_name": "mock-test-data",
+        "remote": true
+      }],
+      "unsafe": { "bindings": [
+        { "name": "IP_RATE_LIMITER", "type": "ratelimit", "namespace_id": "2001", "simple": { "limit": 120, "period": 60 } },
+        { "name": "USER_RATE_LIMITER", "type": "ratelimit", "namespace_id": "2002", "simple": { "limit": 90, "period": 60 } }
+      ] }
+    }
+  }
+}

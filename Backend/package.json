@@ -1,0 +1,36 @@
+{
+  "name": "myquizapp-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/worker.ts",
+  "scripts": {
+    "dev": "wrangler dev --env development --ip 0.0.0.0",
+    "dev:local": "wrangler dev --env development --local --ip 0.0.0.0",
+    "dev:cloud": "npm run dev",
+    "build": "wrangler deploy --dry-run --env development",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/auth.middleware.test.ts tests/college-predictor.service.test.ts tests/anonymous-session.service.test.ts tests/app-account.service.test.ts tests/attempt-response-storage.service.test.ts tests/attempt-response-cleanup.service.test.ts tests/attempt-category.test.ts tests/study-library.service.test.ts tests/study-progress.service.test.ts tests/ncert-books.service.test.ts tests/profile.service.test.ts tests/social-question.test.ts tests/social-challenge.test.ts tests/social-challenge-cleanup.service.test.ts tests/social-friendship.service.test.ts tests/mock-tests.service.test.ts tests/fcm.service.test.ts tests/notification-inbox.service.test.ts tests/limited-request.test.ts",
+    "colleges:build-predictor-index": "node scripts/build-college-predictor-index.mjs",
+    "deploy:development": "wrangler deploy --env development",
+    "db:init:local": "wrangler d1 migrations apply DB --local --env development",
+    "db:init:cloud": "wrangler d1 migrations apply DB --remote --env development"
+  },
+  "dependencies": {
+    "express": "4.21.2",
+    "jose": "6.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "4.17.21",
+    "@types/node": "24.3.0",
+    "typescript": "5.9.2",
+    "wrangler": "^4.156.0"
+  },
+  "overrides": {
+    "iconv-lite": "^0.7.3"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "type": "module"
+}

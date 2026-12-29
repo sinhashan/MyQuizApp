@@ -1,0 +1,1 @@
+- jab bhi expo account change kro to firebas me fingerprint bhi change krna and computer-use mcp server ka use krke copilot ko de dena sab setup kar dega and previous wala clean krke ache se setup kar dega..
