@@ -3,7 +3,6 @@ import test from 'node:test';
 import {
   parseMockTestAttempt, parseMockTestCalendar, parseMockTestCompletionSummary, parseMockTestQuiz, scoreMockTest,
 } from '../src/features/mock-tests/model.ts';
-
 const question = {
   id: 'physics-1',
   type: 'single',
