@@ -15,7 +15,6 @@ const question = {
   correctAnswer: 'Correct',
   explanation: 'A short explanation.',
 };
-
 const quiz = {
   id: 'jee_mains-daily-26-12-2026',
   exam: 'JEE_MAINS',
