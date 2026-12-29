@@ -6,7 +6,6 @@ import {
   isNumericalQuestionType,
   isValidNumericalAnswer,
 } from '../src/utils/numerical-answer.ts';
-
 test('recognizes numerical question labels and common variants', () => {
   for (const type of ['Numerical', 'Numerical Answer Type', 'NAT', 'integer_answer', 'numeric-value']) {
     assert.equal(isNumericalQuestionType(type), true, type);
