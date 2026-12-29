@@ -10,7 +10,6 @@ const source = {
   path: 'physics/chapter-1.json',
   questionIndex: 4,
 };
-
 function challenge(overrides = {}) {
   return {
     id: 'challenge-1',
